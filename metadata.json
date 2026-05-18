@@ -1,0 +1,6 @@
+{
+  "name": "Seulamat",
+  "description": "Emergency tsunami evacuation app with real-time AI guidance, interactive maps, and obstacle detection.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
