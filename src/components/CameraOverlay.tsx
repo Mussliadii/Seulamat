@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Camera, X, Scan, ShieldAlert, CheckCircle2 } from 'lucide-react';
 
-export default function CameraOverlay({ lang = 'id' }: { lang?: 'id' | 'en' | 'aceh' }) {
+export default function CameraOverlay({ lang = 'id', isEmergency }: { lang?: 'id' | 'en' | 'aceh'; isEmergency?: boolean }) {
   const [isOpen, setIsOpen] = useState(false);
   const [scanning, setScanning] = useState(false);
   const [detected, setDetected] = useState(false);
